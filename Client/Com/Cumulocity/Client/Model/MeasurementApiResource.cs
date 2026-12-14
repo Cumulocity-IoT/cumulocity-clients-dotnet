@@ -95,7 +95,7 @@ public sealed class MeasurementApiResource<TMeasurement> where TMeasurement : Me
 	{
 	
 		[JsonPropertyName("measurements")]
-		public List<TMeasurement> PMeasurements { get; set; } = new List<TMeasurement>();
+		public List<TMeasurement>? PMeasurements { get; set; }
 	
 		/// <summary> 
 		/// A URL linking to this resource. <br />

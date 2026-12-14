@@ -26,21 +26,21 @@ public sealed class BasicAuthenticationRestrictions
 	/// </summary>
 	///
 	[JsonPropertyName("forbiddenClients")]
-	public List<string> ForbiddenClients { get; set; } = new List<string>();
+	public List<string>? ForbiddenClients { get; set; }
 
 	/// <summary> 
 	/// List of user agents, passed in <c>User-Agent</c> HTTP header, which are blocked if basic authentication is used. <br />
 	/// </summary>
 	///
 	[JsonPropertyName("forbiddenUserAgents")]
-	public List<string> ForbiddenUserAgents { get; set; } = new List<string>();
+	public List<string>? ForbiddenUserAgents { get; set; }
 
 	/// <summary> 
 	/// List of user agents, passed in <c>User-Agent</c> HTTP header, which are allowed to use basic authentication. <br />
 	/// </summary>
 	///
 	[JsonPropertyName("trustedUserAgents")]
-	public List<string> TrustedUserAgents { get; set; } = new List<string>();
+	public List<string>? TrustedUserAgents { get; set; }
 
 	public override string ToString()
 	{

@@ -171,7 +171,7 @@ public sealed class DailyUsageStatistics
 	/// </summary>
 	///
 	[JsonPropertyName("subscribedApplications")]
-	public List<string> SubscribedApplications { get; set; } = new List<string>();
+	public List<string>? SubscribedApplications { get; set; }
 
 	/// <summary> 
 	/// Sum of all inbound transfers. <br />

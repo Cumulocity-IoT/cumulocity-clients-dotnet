@@ -27,7 +27,7 @@ public sealed class JSONPredicateRepresentation
 	/// </summary>
 	///
 	[JsonPropertyName("childPredicates")]
-	public List<JSONPredicateRepresentation> ChildPredicates { get; set; } = new List<JSONPredicateRepresentation>();
+	public List<JSONPredicateRepresentation>? ChildPredicates { get; set; }
 
 	/// <summary> 
 	/// Operator executed on the parameter from the JWT access token claim pointed by <c>parameterPath</c> and the provided parameter <c>value</c>. <br />

@@ -22,10 +22,10 @@ public sealed class DevicePermissionOwners<TCustomProperties> where TCustomPrope
 {
 
 	[JsonPropertyName("users")]
-	public List<User<TCustomProperties>> Users { get; set; } = new List<User<TCustomProperties>>();
+	public List<User<TCustomProperties>>? Users { get; set; }
 
 	[JsonPropertyName("groups")]
-	public List<Group<TCustomProperties>> Groups { get; set; } = new List<Group<TCustomProperties>>();
+	public List<Group<TCustomProperties>>? Groups { get; set; }
 
 	public override string ToString()
 	{

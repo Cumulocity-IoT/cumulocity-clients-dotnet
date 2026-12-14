@@ -29,7 +29,7 @@ public sealed class OperationCollection<TOperation> where TOperation : Operation
 	/// </summary>
 	///
 	[JsonPropertyName("operations")]
-	public List<TOperation> Operations { get; set; } = new List<TOperation>();
+	public List<TOperation>? Operations { get; set; }
 
 	/// <summary> 
 	/// A URI reference [<see href="https://tools.ietf.org/html/rfc3986" langword="RFC3986" />] to a potential previous page of managed objects. <br />

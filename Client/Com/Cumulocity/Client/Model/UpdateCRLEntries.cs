@@ -22,7 +22,7 @@ public sealed class UpdateCRLEntries
 {
 
 	[JsonPropertyName("crls")]
-	public List<CRLEntry> Crls { get; set; } = new List<CRLEntry>();
+	public List<CRLEntry>? Crls { get; set; }
 
 	public override string ToString()
 	{

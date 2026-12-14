@@ -22,7 +22,7 @@ public sealed class ApplicationVersionCollection
 	/// </summary>
 	///
 	[JsonPropertyName("versions")]
-	public List<ApplicationVersion> Versions { get; set; } = new List<ApplicationVersion>();
+	public List<ApplicationVersion>? Versions { get; set; }
 
 	public override string ToString()
 	{

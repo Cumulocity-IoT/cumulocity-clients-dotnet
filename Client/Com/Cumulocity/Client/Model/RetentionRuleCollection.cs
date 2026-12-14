@@ -36,7 +36,7 @@ public sealed class RetentionRuleCollection
 	/// </summary>
 	///
 	[JsonPropertyName("retentionRules")]
-	public List<RetentionRule> RetentionRules { get; set; } = new List<RetentionRule>();
+	public List<RetentionRule>? RetentionRules { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

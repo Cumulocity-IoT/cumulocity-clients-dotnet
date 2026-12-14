@@ -50,7 +50,7 @@ public sealed class NotificationSubscriptionCollection
 	/// </summary>
 	///
 	[JsonPropertyName("subscriptions")]
-	public List<NotificationSubscription> Subscriptions { get; set; } = new List<NotificationSubscription>();
+	public List<NotificationSubscription>? Subscriptions { get; set; }
 
 	public override string ToString()
 	{

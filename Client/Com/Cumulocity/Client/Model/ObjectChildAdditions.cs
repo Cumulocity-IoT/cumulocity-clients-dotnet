@@ -33,7 +33,7 @@ public sealed class ObjectChildAdditions
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<ManagedObjectReferenceTuple> References { get; set; } = new List<ManagedObjectReferenceTuple>();
+	public List<ManagedObjectReferenceTuple>? References { get; set; }
 
 	/// <summary> 
 	/// Link to this resource's child additions. <br />

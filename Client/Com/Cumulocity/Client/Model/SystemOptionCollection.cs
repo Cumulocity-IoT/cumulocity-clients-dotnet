@@ -26,7 +26,7 @@ public sealed class SystemOptionCollection
 	/// </summary>
 	///
 	[JsonPropertyName("options")]
-	public List<SystemOption> Options { get; set; } = new List<SystemOption>();
+	public List<SystemOption>? Options { get; set; }
 
 	public override string ToString()
 	{

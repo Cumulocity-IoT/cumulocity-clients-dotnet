@@ -22,7 +22,7 @@ public sealed class MeasurementCollection<TMeasurement> where TMeasurement : Mea
 	/// </summary>
 	///
 	[JsonPropertyName("measurements")]
-	public List<TMeasurement> Measurements { get; set; } = new List<TMeasurement>();
+	public List<TMeasurement>? Measurements { get; set; }
 
 	/// <summary> 
 	/// A URI reference [<see href="https://tools.ietf.org/html/rfc3986" langword="RFC3986" />] to a potential next page of managed objects. <br />

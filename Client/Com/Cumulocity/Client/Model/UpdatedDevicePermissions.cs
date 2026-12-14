@@ -22,10 +22,10 @@ public sealed class UpdatedDevicePermissions
 {
 
 	[JsonPropertyName("users")]
-	public List<Users> PUsers { get; set; } = new List<Users>();
+	public List<Users>? PUsers { get; set; }
 
 	[JsonPropertyName("groups")]
-	public List<Groups> PGroups { get; set; } = new List<Groups>();
+	public List<Groups>? PGroups { get; set; }
 
 	public sealed class Users 
 	{

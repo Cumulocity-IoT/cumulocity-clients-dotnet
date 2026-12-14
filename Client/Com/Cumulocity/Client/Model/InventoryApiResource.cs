@@ -64,7 +64,7 @@ public sealed class InventoryApiResource<TManagedObject> where TManagedObject : 
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<TManagedObject> References { get; set; } = new List<TManagedObject>();
+		public List<TManagedObject>? References { get; set; }
 	
 		/// <summary> 
 		/// A URL linking to this resource. <br />

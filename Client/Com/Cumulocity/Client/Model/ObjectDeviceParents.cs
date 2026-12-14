@@ -26,7 +26,7 @@ public sealed class ObjectDeviceParents
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<ManagedObjectReferenceTuple> References { get; set; } = new List<ManagedObjectReferenceTuple>();
+	public List<ManagedObjectReferenceTuple>? References { get; set; }
 
 	/// <summary> 
 	/// Link to this resource's parent objects. <br />

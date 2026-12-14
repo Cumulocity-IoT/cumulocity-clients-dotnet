@@ -95,7 +95,7 @@ public sealed class AuditApiResource<TAuditRecord> where TAuditRecord : AuditRec
 		public string? Self { get; set; }
 	
 		[JsonPropertyName("auditRecords")]
-		public List<TAuditRecord> PAuditRecords { get; set; } = new List<TAuditRecord>();
+		public List<TAuditRecord>? PAuditRecords { get; set; }
 	
 		public override string ToString()
 		{

@@ -26,7 +26,7 @@ public sealed class CurrentUser
 	/// </summary>
 	///
 	[JsonPropertyName("effectiveRoles")]
-	public List<Role> EffectiveRoles { get; set; } = new List<Role>();
+	public List<Role>? EffectiveRoles { get; set; }
 
 	/// <summary> 
 	/// The user's email address. <br />

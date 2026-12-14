@@ -22,7 +22,7 @@ public sealed class ExternalIds
 	/// </summary>
 	///
 	[JsonPropertyName("externalIds")]
-	public List<ExternalId> PExternalIds { get; set; } = new List<ExternalId>();
+	public List<ExternalId>? PExternalIds { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

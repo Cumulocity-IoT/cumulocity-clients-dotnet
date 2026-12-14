@@ -29,7 +29,7 @@ public sealed class MeasurementSeries
 	/// </summary>
 	///
 	[JsonPropertyName("series")]
-	public List<MeasurementFragmentSeries> Series { get; set; } = new List<MeasurementFragmentSeries>();
+	public List<MeasurementFragmentSeries>? Series { get; set; }
 
 	/// <summary> 
 	/// If there were more than 5000 values, the final result was truncated. <br />

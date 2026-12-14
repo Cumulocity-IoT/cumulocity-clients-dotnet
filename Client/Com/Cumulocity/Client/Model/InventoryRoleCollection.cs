@@ -36,7 +36,7 @@ public sealed class InventoryRoleCollection
 	/// </summary>
 	///
 	[JsonPropertyName("roles")]
-	public List<InventoryRole> Roles { get; set; } = new List<InventoryRole>();
+	public List<InventoryRole>? Roles { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

@@ -95,7 +95,7 @@ public sealed class AlarmsApiResource<TAlarm> where TAlarm : Alarm
 		public string? Self { get; set; }
 	
 		[JsonPropertyName("alarms")]
-		public List<TAlarm> PAlarms { get; set; } = new List<TAlarm>();
+		public List<TAlarm>? PAlarms { get; set; }
 	
 		public override string ToString()
 		{

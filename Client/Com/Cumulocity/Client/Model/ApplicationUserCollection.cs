@@ -22,7 +22,7 @@ public sealed class ApplicationUserCollection
 	/// </summary>
 	///
 	[JsonPropertyName("users")]
-	public List<Users> PUsers { get; set; } = new List<Users>();
+	public List<Users>? PUsers { get; set; }
 
 	/// <summary> 
 	/// A user who is subscribed to the current application. <br />

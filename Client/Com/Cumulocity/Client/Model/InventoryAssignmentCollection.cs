@@ -29,7 +29,7 @@ public sealed class InventoryAssignmentCollection
 	/// </summary>
 	///
 	[JsonPropertyName("inventoryAssignments")]
-	public List<InventoryAssignment> InventoryAssignments { get; set; } = new List<InventoryAssignment>();
+	public List<InventoryAssignment>? InventoryAssignments { get; set; }
 
 	public override string ToString()
 	{

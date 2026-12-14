@@ -50,7 +50,7 @@ public sealed class UserCollection<TCustomProperties> where TCustomProperties : 
 	/// </summary>
 	///
 	[JsonPropertyName("users")]
-	public List<User<TCustomProperties>> Users { get; set; } = new List<User<TCustomProperties>>();
+	public List<User<TCustomProperties>>? Users { get; set; }
 
 	public override string ToString()
 	{

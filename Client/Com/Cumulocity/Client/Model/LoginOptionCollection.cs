@@ -26,7 +26,7 @@ public sealed class LoginOptionCollection
 	/// </summary>
 	///
 	[JsonPropertyName("loginOptions")]
-	public List<LoginOption> LoginOptions { get; set; } = new List<LoginOption>();
+	public List<LoginOption>? LoginOptions { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

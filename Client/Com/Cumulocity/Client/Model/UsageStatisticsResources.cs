@@ -40,7 +40,7 @@ public sealed class UsageStatisticsResources
 	/// </summary>
 	///
 	[JsonPropertyName("usedBy")]
-	public List<UsageStatisticsResourcesUsedBy> UsedBy { get; set; } = new List<UsageStatisticsResourcesUsedBy>();
+	public List<UsageStatisticsResourcesUsedBy>? UsedBy { get; set; }
 
 	public override string ToString()
 	{

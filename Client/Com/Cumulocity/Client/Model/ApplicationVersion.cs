@@ -36,7 +36,7 @@ public sealed class ApplicationVersion
 	/// </summary>
 	///
 	[JsonPropertyName("tag")]
-	public List<string> Tag { get; set; } = new List<string>();
+	public List<string>? Tag { get; set; }
 
 	public override string ToString()
 	{

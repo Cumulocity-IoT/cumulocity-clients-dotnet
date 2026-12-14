@@ -47,7 +47,7 @@ public sealed class InventoryRole
 	/// </summary>
 	///
 	[JsonPropertyName("permissions")]
-	public List<InventoryRolePermission> Permissions { get; set; } = new List<InventoryRolePermission>();
+	public List<InventoryRolePermission>? Permissions { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

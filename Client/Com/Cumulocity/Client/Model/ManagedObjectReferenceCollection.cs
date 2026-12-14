@@ -43,7 +43,7 @@ public sealed class ManagedObjectReferenceCollection<TManagedObject> where TMana
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<References<TManagedObject>> PReferences { get; set; } = new List<References<TManagedObject>>();
+	public List<References<TManagedObject>>? PReferences { get; set; }
 
 	/// <summary> 
 	/// Information about paging statistics. <br />
