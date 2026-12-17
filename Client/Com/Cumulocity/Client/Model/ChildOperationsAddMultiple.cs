@@ -22,7 +22,7 @@ public sealed class ChildOperationsAddMultiple
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<References> PReferences { get; set; } = new List<References>();
+	public List<References>? PReferences { get; set; }
 
 	public ChildOperationsAddMultiple() 
 	{

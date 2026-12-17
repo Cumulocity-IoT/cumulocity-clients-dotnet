@@ -22,7 +22,7 @@ public sealed class ManagedObjectCollection<TManagedObject> where TManagedObject
 	/// </summary>
 	///
 	[JsonPropertyName("managedObjects")]
-	public List<TManagedObject> ManagedObjects { get; set; } = new List<TManagedObject>();
+	public List<TManagedObject>? ManagedObjects { get; set; }
 
 	/// <summary> 
 	/// A URI reference [<see href="https://tools.ietf.org/html/rfc3986" langword="RFC3986" />] to a potential next page of managed objects. <br />

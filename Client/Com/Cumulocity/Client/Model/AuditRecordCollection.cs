@@ -50,7 +50,7 @@ public sealed class AuditRecordCollection<TAuditRecord> where TAuditRecord : Aud
 	/// </summary>
 	///
 	[JsonPropertyName("auditRecords")]
-	public List<TAuditRecord> AuditRecords { get; set; } = new List<TAuditRecord>();
+	public List<TAuditRecord>? AuditRecords { get; set; }
 
 	public override string ToString()
 	{

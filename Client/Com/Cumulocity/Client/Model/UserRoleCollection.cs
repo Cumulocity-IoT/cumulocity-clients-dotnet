@@ -36,7 +36,7 @@ public sealed class UserRoleCollection
 	/// </summary>
 	///
 	[JsonPropertyName("roles")]
-	public List<Role> Roles { get; set; } = new List<Role>();
+	public List<Role>? Roles { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

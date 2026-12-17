@@ -50,7 +50,7 @@ public sealed class TenantUsageStatisticsCollection
 	/// </summary>
 	///
 	[JsonPropertyName("usageStatistics")]
-	public List<DailyUsageStatistics> UsageStatistics { get; set; } = new List<DailyUsageStatistics>();
+	public List<DailyUsageStatistics>? UsageStatistics { get; set; }
 
 	public override string ToString()
 	{

@@ -31,7 +31,7 @@ public sealed class NotificationSubscription
 	/// </summary>
 	///
 	[JsonPropertyName("fragmentsToCopy")]
-	public List<string> FragmentsToCopy { get; set; } = new List<string>();
+	public List<string>? FragmentsToCopy { get; set; }
 
 	/// <summary> 
 	/// Unique identifier of the subscription. <br />
@@ -150,7 +150,7 @@ public sealed class NotificationSubscription
 		/// </summary>
 		///
 		[JsonPropertyName("apis")]
-		public List<string> Apis { get; set; } = new List<string>();
+		public List<string>? Apis { get; set; }
 	
 		/// <summary> 
 		/// Used to match the <c>type</c> property of the data. This must either be a string to match one specific type exactly, or be an <c>or</c> OData expression, allowing the filter to match any one of a number of types. <br />

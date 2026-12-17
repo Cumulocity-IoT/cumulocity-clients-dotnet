@@ -51,14 +51,14 @@ public sealed class BulkNewDeviceRequest
 	/// </summary>
 	///
 	[JsonPropertyName("credentialUpdatedList")]
-	public List<CredentialUpdatedList> PCredentialUpdatedList { get; set; } = new List<CredentialUpdatedList>();
+	public List<CredentialUpdatedList>? PCredentialUpdatedList { get; set; }
 
 	/// <summary> 
 	/// An array with details of the failed device credentials. <br />
 	/// </summary>
 	///
 	[JsonPropertyName("failedCreationList")]
-	public List<FailedCreationList> PFailedCreationList { get; set; } = new List<FailedCreationList>();
+	public List<FailedCreationList>? PFailedCreationList { get; set; }
 
 	public sealed class CredentialUpdatedList 
 	{

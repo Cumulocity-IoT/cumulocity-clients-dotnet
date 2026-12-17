@@ -36,7 +36,7 @@ public sealed class UserReferenceCollection<TCustomProperties> where TCustomProp
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<UserReference<TCustomProperties>> References { get; set; } = new List<UserReference<TCustomProperties>>();
+	public List<UserReference<TCustomProperties>>? References { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

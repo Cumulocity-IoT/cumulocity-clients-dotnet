@@ -78,7 +78,7 @@ public sealed class CurrentTenant<TCustomProperties> where TCustomProperties : C
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<Application> References { get; set; } = new List<Application>();
+		public List<Application>? References { get; set; }
 	
 		public override string ToString()
 		{

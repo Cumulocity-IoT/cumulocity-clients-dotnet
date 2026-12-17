@@ -89,14 +89,14 @@ public sealed class Application
 	/// </summary>
 	///
 	[JsonPropertyName("roles")]
-	public List<string> Roles { get; set; } = new List<string>();
+	public List<string>? Roles { get; set; }
 
 	/// <summary> 
 	/// List of permissions required by a microservice to work. <br />
 	/// </summary>
 	///
 	[JsonPropertyName("requiredRoles")]
-	public List<string> RequiredRoles { get; set; } = new List<string>();
+	public List<string>? RequiredRoles { get; set; }
 
 	/// <summary> 
 	/// A flag to indicate if the application has a breadcrumbs navigation on the UI. <br />

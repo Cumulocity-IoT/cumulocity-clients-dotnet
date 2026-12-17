@@ -102,7 +102,7 @@ public sealed class TenantApiResource<TCustomProperties> where TCustomProperties
 		public string? Self { get; set; }
 	
 		[JsonPropertyName("options")]
-		public List<Option> POptions { get; set; } = new List<Option>();
+		public List<Option>? POptions { get; set; }
 	
 		public override string ToString()
 		{
@@ -125,7 +125,7 @@ public sealed class TenantApiResource<TCustomProperties> where TCustomProperties
 		public string? Self { get; set; }
 	
 		[JsonPropertyName("tenants")]
-		public List<Tenant<TCustomProperties>> PTenants { get; set; } = new List<Tenant<TCustomProperties>>();
+		public List<Tenant<TCustomProperties>>? PTenants { get; set; }
 	
 		public override string ToString()
 		{

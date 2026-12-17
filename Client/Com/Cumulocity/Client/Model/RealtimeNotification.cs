@@ -100,7 +100,7 @@ public sealed class RealtimeNotification
 	/// </summary>
 	///
 	[JsonPropertyName("supportedConnectionTypes")]
-	public List<string> SupportedConnectionTypes { get; set; } = new List<string>();
+	public List<string>? SupportedConnectionTypes { get; set; }
 
 	/// <summary> 
 	/// <see href="https://docs.cometd.org/current/reference/#_concepts_bayeux_protocol" langword="Bayeux protocol" /> version used by the client (in a request) or server (in a response). <br />

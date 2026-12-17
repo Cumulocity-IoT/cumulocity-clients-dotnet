@@ -195,7 +195,7 @@ public sealed class SummaryAllTenantsUsageStatistics<TCustomProperties> where TC
 	/// </summary>
 	///
 	[JsonPropertyName("subscribedApplications")]
-	public List<string> SubscribedApplications { get; set; } = new List<string>();
+	public List<string>? SubscribedApplications { get; set; }
 
 	/// <summary> 
 	/// The tenant's company name. <br />

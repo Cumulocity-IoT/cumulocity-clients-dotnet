@@ -54,7 +54,7 @@ public sealed class OptionCollection
 	/// </summary>
 	///
 	[JsonPropertyName("options")]
-	public List<Option> Options { get; set; } = new List<Option>();
+	public List<Option>? Options { get; set; }
 
 	public override string ToString()
 	{

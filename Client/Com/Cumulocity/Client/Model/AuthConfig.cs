@@ -314,14 +314,14 @@ public sealed class AuthConfig
 			/// </summary>
 			///
 			[JsonPropertyName("mappings")]
-			public List<Mappings> PMappings { get; set; } = new List<Mappings>();
+			public List<Mappings>? PMappings { get; set; }
 		
 			/// <summary> 
 			/// Represents rules used to assign inventory roles. <br />
 			/// </summary>
 			///
 			[JsonPropertyName("inventoryMappings")]
-			public List<InventoryMappings> PInventoryMappings { get; set; } = new List<InventoryMappings>();
+			public List<InventoryMappings>? PInventoryMappings { get; set; }
 		
 			/// <summary> 
 			/// Configuration of the mapping. <br />
@@ -376,14 +376,14 @@ public sealed class AuthConfig
 				/// </summary>
 				///
 				[JsonPropertyName("thenApplications")]
-				public List<int> ThenApplications { get; set; } = new List<int>();
+				public List<int>? ThenApplications { get; set; }
 			
 				/// <summary> 
 				/// List of the groups' identifiers. <br />
 				/// </summary>
 				///
 				[JsonPropertyName("thenGroups")]
-				public List<int> ThenGroups { get; set; } = new List<int>();
+				public List<int>? ThenGroups { get; set; }
 			
 				public override string ToString()
 				{
@@ -410,7 +410,7 @@ public sealed class AuthConfig
 				/// </summary>
 				///
 				[JsonPropertyName("thenInventoryRoles")]
-				public List<ThenInventoryRoles> PThenInventoryRoles { get; set; } = new List<ThenInventoryRoles>();
+				public List<ThenInventoryRoles>? PThenInventoryRoles { get; set; }
 			
 				/// <summary> 
 				/// Represents inventory roles for a specific device group. <br />
@@ -431,7 +431,7 @@ public sealed class AuthConfig
 					/// </summary>
 					///
 					[JsonPropertyName("roleIds")]
-					public List<int> RoleIds { get; set; } = new List<int>();
+					public List<int>? RoleIds { get; set; }
 				
 					public override string ToString()
 					{

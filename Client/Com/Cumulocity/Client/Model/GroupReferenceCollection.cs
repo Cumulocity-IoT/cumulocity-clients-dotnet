@@ -29,7 +29,7 @@ public sealed class GroupReferenceCollection<TCustomProperties> where TCustomPro
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<GroupReference<TCustomProperties>> References { get; set; } = new List<GroupReference<TCustomProperties>>();
+	public List<GroupReference<TCustomProperties>>? References { get; set; }
 
 	/// <summary> 
 	/// A URI reference [<see href="https://tools.ietf.org/html/rfc3986" langword="RFC3986" />] to a potential previous page of managed objects. <br />

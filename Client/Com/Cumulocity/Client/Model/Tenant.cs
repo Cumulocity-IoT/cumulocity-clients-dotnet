@@ -156,7 +156,7 @@ public sealed class Tenant<TCustomProperties> where TCustomProperties : CustomPr
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<Application> References { get; set; } = new List<Application>();
+		public List<Application>? References { get; set; }
 	
 		/// <summary> 
 		/// A URL linking to this resource. <br />
@@ -183,7 +183,7 @@ public sealed class Tenant<TCustomProperties> where TCustomProperties : CustomPr
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<Application> References { get; set; } = new List<Application>();
+		public List<Application>? References { get; set; }
 	
 		/// <summary> 
 		/// A URL linking to this resource. <br />

@@ -33,7 +33,7 @@ public sealed class C8yCellInfo
 	/// </summary>
 	///
 	[JsonPropertyName("cellTowers")]
-	public List<C8yCellTower> CellTowers { get; set; } = new List<C8yCellTower>();
+	public List<C8yCellTower>? CellTowers { get; set; }
 
 	public C8yCellInfo() 
 	{

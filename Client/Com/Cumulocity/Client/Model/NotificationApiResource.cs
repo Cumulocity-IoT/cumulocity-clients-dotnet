@@ -67,7 +67,7 @@ public sealed class NotificationApiResource
 		public string? Self { get; set; }
 	
 		[JsonPropertyName("subscriptions")]
-		public List<NotificationSubscription> Subscriptions { get; set; } = new List<NotificationSubscription>();
+		public List<NotificationSubscription>? Subscriptions { get; set; }
 	
 		public override string ToString()
 		{

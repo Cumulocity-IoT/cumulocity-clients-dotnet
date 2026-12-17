@@ -22,7 +22,7 @@ public sealed class Group<TCustomProperties> where TCustomProperties : CustomPro
 	/// </summary>
 	///
 	[JsonPropertyName("applications")]
-	public List<Application> Applications { get; set; } = new List<Application>();
+	public List<Application>? Applications { get; set; }
 
 	/// <summary> 
 	/// An object with a list of custom properties. <br />
@@ -109,7 +109,7 @@ public sealed class Group<TCustomProperties> where TCustomProperties : CustomPro
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<RoleReference> References { get; set; } = new List<RoleReference>();
+		public List<RoleReference>? References { get; set; }
 	
 		/// <summary> 
 		/// Information about paging statistics. <br />
@@ -143,7 +143,7 @@ public sealed class Group<TCustomProperties> where TCustomProperties : CustomPro
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<User<TCustomProperties>> References { get; set; } = new List<User<TCustomProperties>>();
+		public List<User<TCustomProperties>>? References { get; set; }
 	
 		public override string ToString()
 		{

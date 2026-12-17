@@ -36,7 +36,7 @@ public sealed class ApplicationReferenceCollection
 	/// </summary>
 	///
 	[JsonPropertyName("references")]
-	public List<Application> References { get; set; } = new List<Application>();
+	public List<Application>? References { get; set; }
 
 	/// <summary> 
 	/// A URL linking to this resource. <br />

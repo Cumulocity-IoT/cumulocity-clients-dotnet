@@ -88,7 +88,7 @@ public sealed class EventsApiResource<TEvent> where TEvent : Event
 		public string? Self { get; set; }
 	
 		[JsonPropertyName("events")]
-		public List<TEvent> PEvents { get; set; } = new List<TEvent>();
+		public List<TEvent>? PEvents { get; set; }
 	
 		public override string ToString()
 		{

@@ -54,7 +54,7 @@ public sealed class TenantUsageStatisticsFileCollection
 	/// </summary>
 	///
 	[JsonPropertyName("statisticsFiles")]
-	public List<StatisticsFile> StatisticsFiles { get; set; } = new List<StatisticsFile>();
+	public List<StatisticsFile>? StatisticsFiles { get; set; }
 
 	public override string ToString()
 	{

@@ -50,7 +50,7 @@ public sealed class TenantCollection<TCustomProperties> where TCustomProperties 
 	/// </summary>
 	///
 	[JsonPropertyName("tenants")]
-	public List<Tenant<TCustomProperties>> Tenants { get; set; } = new List<Tenant<TCustomProperties>>();
+	public List<Tenant<TCustomProperties>>? Tenants { get; set; }
 
 	public override string ToString()
 	{

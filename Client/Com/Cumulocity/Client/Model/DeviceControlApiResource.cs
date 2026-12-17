@@ -85,7 +85,7 @@ public sealed class DeviceControlApiResource
 		/// </summary>
 		///
 		[JsonPropertyName("operations")]
-		public List<OperationReference> POperations { get; set; } = new List<OperationReference>();
+		public List<OperationReference>? POperations { get; set; }
 	
 		public override string ToString()
 		{

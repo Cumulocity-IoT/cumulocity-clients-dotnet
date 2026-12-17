@@ -22,7 +22,7 @@ public sealed class ApplicationBinaries
 	/// </summary>
 	///
 	[JsonPropertyName("attachments")]
-	public List<Attachments> PAttachments { get; set; } = new List<Attachments>();
+	public List<Attachments>? PAttachments { get; set; }
 
 	public sealed class Attachments 
 	{

@@ -47,7 +47,7 @@ public sealed class DeviceStatisticsCollection
 	/// </summary>
 	///
 	[JsonPropertyName("statistics")]
-	public List<DeviceStatistics> Statistics { get; set; } = new List<DeviceStatistics>();
+	public List<DeviceStatistics>? Statistics { get; set; }
 
 	public override string ToString()
 	{

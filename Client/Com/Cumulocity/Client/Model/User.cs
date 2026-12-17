@@ -23,7 +23,7 @@ public sealed class User<TCustomProperties> where TCustomProperties : CustomProp
 	/// </summary>
 	///
 	[JsonPropertyName("applications")]
-	public List<Application> Applications { get; set; } = new List<Application>();
+	public List<Application>? Applications { get; set; }
 
 	/// <summary> 
 	/// An object with a list of custom properties. <br />
@@ -209,7 +209,7 @@ public sealed class User<TCustomProperties> where TCustomProperties : CustomProp
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<GroupReference<TCustomProperties>> References { get; set; } = new List<GroupReference<TCustomProperties>>();
+		public List<GroupReference<TCustomProperties>>? References { get; set; }
 	
 		/// <summary> 
 		/// Information about paging statistics. <br />
@@ -244,7 +244,7 @@ public sealed class User<TCustomProperties> where TCustomProperties : CustomProp
 		/// </summary>
 		///
 		[JsonPropertyName("references")]
-		public List<RoleReference> References { get; set; } = new List<RoleReference>();
+		public List<RoleReference>? References { get; set; }
 	
 		/// <summary> 
 		/// Information about paging statistics. <br />

@@ -26,7 +26,7 @@ public sealed class InventoryAssignmentReference
 	/// </summary>
 	///
 	[JsonPropertyName("roles")]
-	public List<Roles> PRoles { get; set; } = new List<Roles>();
+	public List<Roles>? PRoles { get; set; }
 
 	public sealed class Roles 
 	{

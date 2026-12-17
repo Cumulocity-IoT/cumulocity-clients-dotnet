@@ -40,7 +40,7 @@ public sealed class DeviceStatistics
 	/// </summary>
 	///
 	[JsonPropertyName("deviceParents")]
-	public List<string> DeviceParents { get; set; } = new List<string>();
+	public List<string>? DeviceParents { get; set; }
 
 	/// <summary> 
 	/// Value of the <c>type</c> field from the corresponding device. Available only with monthly data. <br />

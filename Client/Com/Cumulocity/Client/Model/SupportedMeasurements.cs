@@ -22,7 +22,7 @@ public sealed class SupportedMeasurements
 	/// </summary>
 	///
 	[JsonPropertyName("c8y_SupportedMeasurements")]
-	public List<string> C8ySupportedMeasurements { get; set; } = new List<string>();
+	public List<string>? C8ySupportedMeasurements { get; set; }
 
 	public override string ToString()
 	{
